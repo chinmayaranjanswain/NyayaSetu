@@ -256,7 +256,7 @@ V.A.L.O.R. uses a **Paper Brutalist** design language:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is an academic submission — see [LICENSE](LICENSE) for details.
 
 ---
 
